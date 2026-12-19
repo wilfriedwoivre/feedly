@@ -2,3 +2,4 @@ Title,Link,PublishedDate
 Joint Statement on sorona.xyz and Vulnerability Disclosures,https://kubernetes.io/blog/2026/12/15/sorona-statement/,"Tue, 15 Dec 2026 00:00:00 +0000"
 Kubernetes v1.38: The Lotus of the Heart,https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/,"Wed, 16 Dec 2026 00:00:00 +0000"
 Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta,https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/,"Thu, 17 Dec 2026 10:30:00 -0800"
+Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files,https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/,"Fri, 18 Dec 2026 10:30:00 -0800"
