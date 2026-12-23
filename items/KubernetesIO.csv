@@ -2,3 +2,4 @@ Title,Link,PublishedDate
 Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta,https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/,"Thu, 17 Dec 2026 10:30:00 -0800"
 Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files,https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/,"Fri, 18 Dec 2026 10:30:00 -0800"
 Kubernetes v1.38: kubectl user preferences (kuberc) are now stable,https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/,"Mon, 21 Dec 2026 10:30:00 -0800"
+Kubernetes v1.38: Seccomp profiles from OCI registries (alpha),https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/,"Tue, 22 Dec 2026 10:30:00 -0800"
