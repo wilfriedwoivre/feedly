@@ -1,2 +1,3 @@
 Title,Link,PublishedDate
 Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations,https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/,"Tue, 29 Dec 2026 10:30:00 -0800"
+Kubernetes v1.38: Reporting Node Drain Progress,https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/,"Thu, 31 Dec 2026 10:30:00 -0800"
